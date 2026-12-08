@@ -1,4 +1,4 @@
-package com.sumanalla.document_smart_search;
+package io.documentsmartsearch;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

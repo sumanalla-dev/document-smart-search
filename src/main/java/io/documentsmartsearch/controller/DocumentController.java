@@ -1,6 +1,6 @@
-package com.sumanalla.document_smart_search.controller;
+package io.documentsmartsearch.controller;
 
-import com.sumanalla.document_smart_search.service.DocumentService;
+import io.documentsmartsearch.service.DocumentService;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;

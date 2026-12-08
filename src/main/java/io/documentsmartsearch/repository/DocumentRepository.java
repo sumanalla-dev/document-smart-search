@@ -1,4 +1,4 @@
-package com.sumanalla.document_smart_search.repository;
+package io.documentsmartsearch.repository;
 
 import org.springframework.stereotype.Repository;
 

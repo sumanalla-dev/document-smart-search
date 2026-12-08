@@ -1,6 +1,6 @@
-package com.sumanalla.document_smart_search.service;
+package io.documentsmartsearch.service;
 
-import com.sumanalla.document_smart_search.repository.DocumentRepository;
+import io.documentsmartsearch.repository.DocumentRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
